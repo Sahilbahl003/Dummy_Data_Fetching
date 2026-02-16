@@ -1,0 +1,29 @@
+#piggu {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  gap: 15px;
+  padding: 25px;
+}
+
+.card {
+  background-color: rgb(66, 66, 213);
+  color: white;
+  padding: 25px;
+  transition: 0.3s ease-in-out;
+}
+
+.image{
+    border-radius: 50%;
+    background-color: rgb(138, 138, 239);
+    transition: 0.3s ease-in-out;
+}
+
+.image:hover{
+    transform: scale(1.1);
+}
+
+.card:hover{
+    transform: scale(1.1);
+    background-color: rgb(183, 183, 244);
+    color:rgb(66, 66, 213);
+}
